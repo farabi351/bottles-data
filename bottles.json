@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "name": "Crystal Reserve Water Bottle",
+    "brand": "AquaLux",
+    "price": 129.99,
+    "capacity_ml": 750,
+    "material": "Crystal Glass",
+    "origin": "Switzerland"
+  },
+  {
+    "id": 2,
+    "name": "Titanium Elite Flask",
+    "brand": "MetalForge",
+    "price": 249.50,
+    "capacity_ml": 1000,
+    "material": "Titanium",
+    "origin": "Japan"
+  },
+  {
+    "id": 3,
+    "name": "Diamond Edge Hydration Bottle",
+    "brand": "LuxHydro",
+    "price": 399.00,
+    "capacity_ml": 600,
+    "material": "Reinforced Glass",
+    "origin": "France"
+  },
+  {
+    "id": 4,
+    "name": "Gold-Plated Royal Bottle",
+    "brand": "Regalia",
+    "price": 799.99,
+    "capacity_ml": 750,
+    "material": "24K Gold-Plated Steel",
+    "origin": "UAE"
+  },
+  {
+    "id": 5,
+    "name": "Carbon Fiber Sport Elite",
+    "brand": "Athletica",
+    "price": 299.00,
+    "capacity_ml": 900,
+    "material": "Carbon Fiber",
+    "origin": "USA"
+  },
+  {
+    "id": 6,
+    "name": "Gourmet Mineral Water Bottle",
+    "brand": "BlueSpring",
+    "price": 150.25,
+    "capacity_ml": 500,
+    "material": "Premium Glass",
+    "origin": "Iceland"
+  },
+  {
+    "id": 7,
+    "name": "Sapphire Edition Bottle",
+    "brand": "CrystalWave",
+    "price": 450.10,
+    "capacity_ml": 1000,
+    "material": "Sapphire-Coated Glass",
+    "origin": "Italy"
+  },
+  {
+    "id": 8,
+    "name": "Obsidian Thermal Bottle",
+    "brand": "Volcanica",
+    "price": 320.75,
+    "capacity_ml": 800,
+    "material": "Obsidian Stone",
+    "origin": "New Zealand"
+  },
+  {
+    "id": 9,
+    "name": "Platinum Edition Hydration Bottle",
+    "brand": "LuxForge",
+    "price": 599.99,
+    "capacity_ml": 750,
+    "material": "Platinum-Coated Steel",
+    "origin": "Germany"
+  },
+  {
+    "id": 10,
+    "name": "Royal Heritage Flask",
+    "brand": "Kingston",
+    "price": 725.00,
+    "capacity_ml": 1000,
+    "material": "Vintage Copper",
+    "origin": "UK"
+  },
+  {
+    "id": 11,
+    "name": "Arctic Glacier Bottle",
+    "brand": "FrostPure",
+    "price": 210.00,
+    "capacity_ml": 700,
+    "material": "Ice-Grade Glass",
+    "origin": "Norway"
+  },
+  {
+    "id": 12,
+    "name": "Onyx Thermal Bottle",
+    "brand": "StoneLux",
+    "price": 265.80,
+    "capacity_ml": 850,
+    "material": "Onyx Stone",
+    "origin": "Turkey"
+  },
+  {
+    "id": 13,
+    "name": "Pearl White Hydration Bottle",
+    "brand": "Oceania",
+    "price": 185.30,
+    "capacity_ml": 600,
+    "material": "Pearl-Coated Glass",
+    "origin": "Australia"
+  },
+  {
+    "id": 14,
+    "name": "Vintage Steel Adventurer Bottle",
+    "brand": "TrailMasters",
+    "price": 225.20,
+    "capacity_ml": 900,
+    "material": "Vintage Stainless Steel",
+    "origin": "Canada"
+  },
+  {
+    "id": 15,
+    "name": "Lunar Alloy Bottle",
+    "brand": "AstroHydro",
+    "price": 340.50,
+    "capacity_ml": 1000,
+    "material": "Aerospace Alloy",
+    "origin": "USA"
+  },
+  {
+    "id": 16,
+    "name": "Emerald Leaf Glass Bottle",
+    "brand": "GreenMist",
+    "price": 165.75,
+    "capacity_ml": 750,
+    "material": "Hand-Blown Glass",
+    "origin": "Ireland"
+  },
+  {
+    "id": 17,
+    "name": "Supreme Thermal Bottle",
+    "brand": "HeatCore",
+    "price": 289.99,
+    "capacity_ml": 1100,
+    "material": "Double-Insulated Steel",
+    "origin": "Sweden"
+  },
+  {
+    "id": 18,
+    "name": "Royal Blue Elite Bottle",
+    "brand": "HydroKing",
+    "price": 415.40,
+    "capacity_ml": 900,
+    "material": "Cobalt Glass",
+    "origin": "Denmark"
+  },
+  {
+    "id": 19,
+    "name": "Midnight Chrome Flask",
+    "brand": "UrbanLux",
+    "price": 370.99,
+    "capacity_ml": 800,
+    "material": "Chrome Steel",
+    "origin": "Singapore"
+  },
+  {
+    "id": 20,
+    "name": "Desert Gold Insulated Bottle",
+    "brand": "SaharaElite",
+    "price": 505.95,
+    "capacity_ml": 1000,
+    "material": "Gold-Coated Alloy",
+    "origin": "Morocco"
+  }
+]
